@@ -3,9 +3,9 @@ import pandas as pd
 import io
 import argparse
 
-disciplineMapping = pd.read_csv("mapping/disciplines.csv").astype(str)
-countriesMapping = pd.read_csv("mapping/countries.csv").astype(str)
-areaMapping = pd.read_csv("mapping/areas.csv").astype(str)
+disciplineMapping = pd.read_csv("mapping/disciplines.csv", keep_default_na=False).astype(str)
+countriesMapping = pd.read_csv("mapping/countries.csv", keep_default_na=False).astype(str)
+areaMapping = pd.read_csv("mapping/areas.csv", keep_default_na=False).astype(str)
 
 if __name__ == '__main__':
     argparse = argparse.ArgumentParser()
@@ -46,7 +46,7 @@ if __name__ == '__main__':
     df = df.iloc[event_code_index:]
     df.columns = df.iloc[0]
     df = df[1:]
-    df.reset_index(drop=True, inplace=True)
+    df = df.reset_index(drop=True)
 
     # Drop every row where vacant is set
     df = df[~df.eq("vacant").any(axis=1)]
@@ -153,12 +153,12 @@ if __name__ == '__main__':
         df = pd.merge(df, mapping, on="NPC", how="left")
         df = df.rename(columns={"AreaId": "Typ"})
         # NPC RPA  -> Neutral Paralympic Athlete,Russia Paralympic Committee
-        df["Typ"] = df["Typ"].fillna(0)
+        df["Typ"] = df["Typ"].fillna("0")
     
 
     df["Umgebung"] = "Outdoor"
 
-    df["Result"] = df["Time"].fillna(df["Width"]).fillna(df["Points"])
+    df["Result"] = df["Time"].astype(object).fillna(df["Width"].astype(object)).fillna(df["Points"].astype(object))
     df = df.rename(columns={"Wind Speed": "Wind", "Family Name": "Name", "Given Name": "Vorname", "Birth": "YOB", "NPC": "Nation", "Date": "Datum", "City": "RORT", "Result": "Leistung", "Record Type": "Code"})
 
     if(args.code):
