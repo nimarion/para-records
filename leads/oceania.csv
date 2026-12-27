@@ -30,7 +30,7 @@ PAL;6;MT20;400;0:54.45;;Hendy;Lindsey;AUS;1997;AUS;Sydney;2026-04-09;Male;Outdoo
 PAL;6;MT34;400;0:49.54;;McCracken;Rheed;AUS;1997;AUS;Canberra;2026-01-25;Male;Outdoor
 PAL;6;MT35;400;1:01.70;;Fairweather;Jordan;AUS;2004;AUS;Canberra;2026-01-25;Male;Outdoor
 PAL;6;MT37;400;1:06.89;;Kits;Daniel;NZL;2007;AUS;Darwin;2026-05-20;Male;Outdoor
-PAL;6;MT38;400;0:51.47;;Warrilow;Mitchell;AUS;2010;AUS;Darwin;2026-05-20;Male;Outdoor
+PAL;6;MT38;400;0:51.24;;Warrilow;Mitchell;AUS;2010;AUS;Perth;2026-10-31;Male;Outdoor
 PAL;6;MT47;400;0:53.60;;Page;Jaydon;AUS;2004;AUS;Canberra;2026-02-28;Male;Outdoor
 PAL;6;MT54;400;0:48.34;;Carter;Samuel;AUS;1991;AUS;Canberra;2026-01-21;Male;Outdoor
 PAL;6;MT72;400;1:37.90;;Mattinson;Thomas;AUS;2009;AUS;Canberra;2026-01-21;Male;Outdoor
@@ -47,6 +47,7 @@ PAL;6;MT38;1K5;3:46.71;;Hincksman;Angus;AUS;2005;AUS;Sydney;2026-04-09;Male;Outd
 PAL;6;MT46;1K5;3:52.13;;Roeger;Michael;AUS;1988;AUS;Sydney;2026-04-09;Male;Outdoor
 PAL;6;MT53;1K5;4:16.70;;Colman;Richard;AUS;1984;AUS;Canberra;2026-01-21;Male;Outdoor
 PAL;6;MT54;1K5;2:59.61;;Carter;Samuel;AUS;1991;GBR;London;2026-07-18;Male;Outdoor
+PAL;6;MT13;5K0;15:11.66;;Short;William;AUS;2007;AUS;Melbourne;2026-11-19;Male;Outdoor
 PAL;6;MT54;5K0;11:01.80;;Movold;Jaden;NZL;2004;SUI;Nottwil;2026-05-22;Male;Outdoor
 PAL;6;MT38;MAR;2:58:04;;Kenzie;Deon;AUS;1996;USA;Boston;2026-04-20;Male;Outdoor
 PAL;6;MT46;MAR;2:18:36;;Roeger;Michael;AUS;1988;AUS;Sydney;2026-08-30;Male;Outdoor
@@ -110,7 +111,7 @@ PAL;6;WT35;200;0:36.35;-0.7;Giddings;Summer;AUS;2002;AUS;Sydney;2026-03-22;Femal
 PAL;6;WT36;200;0:27.35;-0.6;Aitchison;Danielle;NZL;2001;AUS;Sydney;2026-04-12;Female;Outdoor
 PAL;6;WT37;200;0:28.96;0.3;Snowden;Akeesha;AUS;2005;AUS;Adelaide;2026-03-09;Female;Outdoor
 PAL;6;WT38;200;0:26.92;1.3;Clarke;Rhiannon;AUS;2002;GBR;Glasgow;2026-08-01;Female;Outdoor
-PAL;6;WT44;200;0:31.16;0.6;Gilmour;Lucy;AUS;2010;AUS;Darwin;2026-05-19;Female;Outdoor
+PAL;6;WT44;200;0:30.17;1.9;Elcoate;Makayla;AUS;2011;AUS;Brisbane;2026-10-02;Female;Outdoor
 PAL;6;WT47;200;0:25.63;0.8;Grimaldi;Anna;NZL;1997;NZL;Christchurch;2026-02-21;Female;Outdoor
 PAL;6;WT53;200;0:32.66;0.8;James;Sarah;NZL;2004;AUS;Canberra;2026-01-23;Female;Outdoor
 PAL;6;WT54;200;0:31.93;0.8;Fisher;Aimee;AUS;2001;AUS;Canberra;2026-01-23;Female;Outdoor
@@ -120,8 +121,9 @@ PAL;6;WT33;400;1:31.15;;Clifton-Bligh;Sarah;AUS;2004;AUS;Canberra;2026-01-21;Fem
 PAL;6;WT34;400;1:12.58;;Espie;Coco;AUS;2008;SUI;Arbon;2026-05-14;Female;Outdoor
 PAL;6;WT36;400;1:13.37;;Colley;Tamsin;AUS;2002;AUS;Sydney;2026-04-09;Female;Outdoor
 PAL;6;WT37;400;1:09.20;;Snowden;Akeesha;AUS;2005;AUS;Sydney;2026-04-09;Female;Outdoor
-PAL;6;WT38;400;1:04.82;;Sharp;Layla;AUS;2007;AUS;Canberra;2026-01-25;Female;Outdoor
+PAL;6;WT38;400;1:03.67;;Brittain;Briseis;AUS;2008;AUS;Darwin;2026-09-11;Female;Outdoor
 PAL;6;WT44;400;1:10.44;;Gilmour;Lucy;AUS;2010;AUS;Darwin;2026-05-20;Female;Outdoor
+PAL;6;WT47;400;1:01.70;;Millerd;Natalie;AUS;2006;AUS;Canberra;2026-11-14;Female;Outdoor
 PAL;6;WT53;400;1:00.33;;Ballard;Angela;AUS;1982;AUS;Canberra;2026-01-21;Female;Outdoor
 PAL;6;WT54;400;1:00.15;;Ault-Connell;Eliza;AUS;1981;GBR;Glasgow;2026-08-01;Female;Outdoor
 PAL;6;WT72;400;1:09.33;;Strong;Maria;AUS;1971;AUS;Canberra;2026-01-25;Female;Outdoor
@@ -138,7 +140,7 @@ PAL;6;WT34;1K5;4:44.96;;Espie;Coco;AUS;2008;AUS;Canberra;2026-01-22;Female;Outdo
 PAL;6;WT53;1K5;4:05.53;;Ballard;Angela;AUS;1982;AUS;Canberra;2026-01-22;Female;Outdoor
 PAL;6;WT54;1K5;3:40.84;;Ault-Connell;Eliza;AUS;1981;GBR;Glasgow;2026-07-31;Female;Outdoor
 PAL;6;WT72;1K5;4:54.41;;Strong;Maria;AUS;1971;AUS;Canberra;2026-01-21;Female;Outdoor
-PAL;6;WT20;5K0;17:02.28;;Colman;Annabelle;AUS;2004;AUS;Sydney;2026-04-12;Female;Outdoor
+PAL;6;WT20;5K0;16:51.74;;Colman;Annabelle;AUS;2004;AUS;Melbourne;2026-11-19;Female;Outdoor
 PAL;6;WT54;5K0;14:47.33;;Dingley;Mikaela;AUS;1994;AUS;Canberra;2026-01-23;Female;Outdoor
 PAL;6;WT53;5S;34:26.0;;Dawes;Christie;AUS;1980;USA;Boston;2026-04-18;Female;Outdoor
 PAL;6;WT54;5S;34:26.0;;Dawes;Christie;AUS;1980;USA;Boston;2026-04-18;Female;Outdoor
@@ -168,6 +170,8 @@ PAL;6;WF42;DIS;25.66;;Vatunisolo;Naibili;FIJ;1990;AUS;Darwin;2026-05-22;Female;O
 PAL;6;WF44;DIS;23.49;;Edward;Regina;PNG;1989;AUS;Brisbane;2026-03-12;Female;Outdoor
 PAL;6;WF46;DIS;25.41;;Blackmore;Lauren;NZL;2009;AUS;Darwin;2026-05-22;Female;Outdoor
 PAL;6;WF57;DIS;20.21;;Marshall-Kirkwood;Milly;NZL;2008;AUS;Canberra;2026-01-26;Female;Outdoor
+PAL;6;WF34;SPE;16.87;;Crees;Dayna;AUS;2002;AUS;Brisbane;2026-10-03;Female;Outdoor
+PAL;6;WF38;SPE;14.63;;Reidy;Alison;AUS;1983;AUS;Darwin;2026-09-11;Female;Outdoor
 PAL;6;WF44;SPE;29.14;;Edward;Regina;PNG;1989;AUS;Darwin;2026-05-18;Female;Outdoor
 PAL;6;WF46;SPE;19.73;;Blackmore;Lauren;NZL;2009;AUS;Darwin;2026-05-18;Female;Outdoor
 PAL;6;WF57;SPE;14.72;;Prebble;Indygo;AUS;2004;AUS;Darwin;2026-05-19;Female;Outdoor

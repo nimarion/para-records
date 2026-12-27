@@ -5,7 +5,7 @@ PAL;7;MT13;100;0:11.14;0.2;Barros Ferreira;Fabricio Junior;BRA;1998;BRA;São Pau
 PAL;7;MT34;100;0:15.38;1.0;Cormier;Dante;CAN;2006;SUI;Nottwil;2026-05-23;Male;Outdoor
 PAL;7;MT35;100;0:11.60;-0.8;Caetano Nascimento;Henrique;BRA;1999;BRA;Sao Paulo;2026-04-01;Male;Outdoor
 PAL;7;MT36;100;0:11.92;0.5;Chavez;Alexis Sebastian;ARG;2002;ARG;Neuquen;2026-03-20;Male;Outdoor
-PAL;7;MT37;100;0:11.35;0.1;Gomes de Mendonca;Ricardo;BRA;1990;BRA;São Paulo;2026-08-13;Male;Outdoor
+PAL;7;MT37;100;0:11.16;1.2;Gomes de Mendonca;Ricardo;BRA;1990;UZB;Tashkent;2026-11-02;Male;Outdoor
 PAL;7;MT38;100;0:10.67;-0.1;Blackwell;Jaydin;USA;2004;USA;Eugene;2026-07-04;Male;Outdoor
 PAL;7;MT44;100;0:11.05;-0.9;de Lima;Matheus;BRA;2003;MAR;Rabat;2026-04-23;Male;Outdoor
 PAL;7;MT46;100;0:10.80;0.5;Sousa Pereira;Lucas;BRA;1999;COL;Valledupar;2026-07-12;Male;Outdoor
@@ -18,31 +18,35 @@ PAL;7;MT62;100;0:11.02;-0.1;Woodhall;Hunter;USA;1999;USA;Eugene;2026-07-04;Male;
 PAL;7;MT63;100;0:12.50;-0.9;Jackson;Desmond;USA;1999;USA;New York;2026-07-25;Male;Outdoor
 PAL;7;MT64;100;0:10.61;1.7;Guity Guity;Sherman Isidro;CRC;1996;MEX;Tlaxcala;2026-07-23;Male;Outdoor
 PAL;7;MT71;100;0:22.74;-0.8;Cabral;Vinicius Augusto;BRA;2001;BRA;Sao Paulo;2026-04-01;Male;Outdoor
-PAL;7;MT72;100;0:15.22;0.9;Matos Marques Cunha;Joao;BRA;2007;SUI;Nottwil;2026-05-23;Male;Outdoor
+PAL;7;MT72;100;0:14.49;0.1;Cabral Donadelli Da Co;Yuri Eduardo;BRA;2007;BRA;São Paulo;2026-11-12;Male;Outdoor
+PAL;7;MT11;200;0:24.37;-0.2;Goncalves de Lima Da Silv;Kim Wagner;BRA;1981;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT12;200;0:23.42;1.9;Malone;Noah;USA;2001;USA;Walnut;2026-04-18;Male;Outdoor
-PAL;7;MT13;200;0:23.21;-0.5;Acosta Manjarres;Yamil David;COL;1997;COL;Cali;2026-02-28;Male;Outdoor
+PAL;7;MT13;200;0:23.11;-1.1;Barros Ferreira;Fabricio Junior;BRA;1998;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT34;200;0:35.67;-3.0;Powell;Weston;USA;2008;USA;San Antonio;2026-04-24;Male;Outdoor
 PAL;7;MT35;200;0:23.55;-1.3;Caetano Nascimento;Henrique;BRA;1999;BRA;Sao Paulo;2026-04-02;Male;Outdoor
-PAL;7;MT36;200;0:30.04;1.7;Winter;Sam;USA;2005;USA;Fargo;2026-05-08;Male;Outdoor
-PAL;7;MT37;200;0:22.80;-1.3;Da Silva Chaves;Bartolomeu;BRA;2001;BRA;Sao Paulo;2026-04-02;Male;Outdoor
+PAL;7;MT36;200;0:26.96;-0.6;Silva Da Silva;Keven Igor;BRA;2004;BRA;São Paulo;2026-11-13;Male;Outdoor
+PAL;7;MT37;200;0:22.68;0.0;Luiz Da Costa;Christian Gabriel;BRA;2002;UZB;Tashkent;2026-11-03;Male;Outdoor
 PAL;7;MT38;200;0:21.18;-1.3;Blackwell;Jaydin;USA;2004;USA;Ann Arbor;2026-06-27;Male;Outdoor
 PAL;7;MT44;200;0:23.33;1.5;Vives Suarez;Yamel Luis;CUB;1998;TUN;Tunis;2026-06-17;Male;Outdoor
+PAL;7;MT46;200;0:22.69;0.0;de Sousa Lima;Lucas;BRA;1995;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT47;200;0:22.55;1.5;Best;Korban;USA;2003;USA;San Diego;2026-03-13;Male;Outdoor
 PAL;7;MT51;200;0:40.13;1.2;Navarro Sanchez;Edgar Cesareo;MEX;1971;SUI;Arbon;2026-05-16;Male;Outdoor
 PAL;7;MT52;200;0:30.27;-1.2;Bouchard;Anthony;CAN;1992;CAN;Sherbrooke;2026-06-13;Male;Outdoor
 PAL;7;MT53;200;0:26.74;0.3;Fernandes Da Silva;Ariosvaldo;BRA;1976;SUI;Nottwil;2026-05-21;Male;Outdoor
 PAL;7;MT54;200;0:26.68;2.0;Christophe;Isaiah;CAN;1994;CAN;Ottawa;2026-06-20;Male;Outdoor
 PAL;7;MT64;200;0:22.56;0.5;Fortes;Wallison Andre;BRA;1996;NED;Hengelo;2026-06-21;Male;Outdoor
-PAL;7;MT72;200;0:39.94;0.8;Anwar;Michael;USA;1995;SUI;Nottwil;2026-05-21;Male;Outdoor
-PAL;7;MT11;400;0:53.30;;Mendes Da Silva;Daniel;BRA;1979;BRA;São Paulo;2026-08-13;Male;Outdoor
+PAL;7;MT71;200;0:47.91;-1.4;Cabral;Vinicius Augusto;BRA;2001;BRA;São Paulo;2026-11-13;Male;Outdoor
+PAL;7;MT72;200;0:36.41;-1.1;Fagundes Rosemback Mirand;Leonardo;BRA;1975;BRA;São Paulo;2026-11-13;Male;Outdoor
+PAL;7;MT11;400;0:53.11;;de Souza Gomes;Felipe;BRA;1986;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT12;400;0:50.17;;Vazquez;Fernando;ARG;1999;COL;Valledupar;2026-07-13;Male;Outdoor
 PAL;7;MT13;400;0:49.84;;Acosta Manjarres;Yamil David;COL;1997;COL;Valledupar;2026-07-13;Male;Outdoor
 PAL;7;MT20;400;0:47.31;;Guarin Zapata;Samuel;COL;2004;COL;Valledupar;2026-07-13;Male;Outdoor
 PAL;7;MT34;400;0:49.34;;Smeenk;Austin;CAN;1997;SUI;Nottwil;2026-05-22;Male;Outdoor
 PAL;7;MT35;400;0:50.17;;Villa;Maximiliano;ARG;2007;COL;Valledupar;2026-07-13;Male;Outdoor
-PAL;7;MT36;400;0:57.67;;Dos Santos Rodrigues;Jonas Rairan;BRA;2005;COL;Cali;2026-09-18;Male;Outdoor
+PAL;7;MT36;400;0:57.38;;Dos Santos Rodrigues;Jonas Rairan;BRA;2005;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT37;400;0:50.18;;Da Silva Chaves;Bartolomeu;BRA;2001;BRA;Sao Paulo;2026-04-01;Male;Outdoor
 PAL;7;MT38;400;0:47.23;;Blackwell;Jaydin;USA;2004;USA;New York;2026-07-24;Male;Outdoor
+PAL;7;MT44;400;1:00.37;;Gomes de Oliveira;Ricardo;BRA;1982;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT45;400;0:51.34;;Sample;Rayven;USA;2002;USA;New York;2026-07-24;Male;Outdoor
 PAL;7;MT46;400;0:49.21;;Lara Rodallega;Luis Fernando;COL;2000;COL;Valledupar;2026-07-13;Male;Outdoor
 PAL;7;MT47;400;0:48.04;;de Moraes;Thomaz Ruan;BRA;2001;BRA;São Paulo;2026-08-13;Male;Outdoor
@@ -52,6 +56,8 @@ PAL;7;MT53;400;0:47.42;;Lakatos;Brent;CAN;1980;SUI;Nottwil;2026-05-22;Male;Outdo
 PAL;7;MT54;400;0:45.86;;Romanchuk;Daniel;USA;1998;USA;New York;2026-07-25;Male;Outdoor
 PAL;7;MT62;400;0:46.07;;Woodhall;Hunter;USA;1999;USA;Nashville;2026-06-05;Male;Outdoor
 PAL;7;MT72;400;1:02.51;;Cabral Donadelli Da Co;Yuri Eduardo;BRA;2007;COL;Cali;2026-09-18;Male;Outdoor
+PAL;7;MT11;800;2:32.25;;Coelho Da Silva;Josoaldo;BRA;1987;BRA;São Paulo;2026-11-13;Male;Outdoor
+PAL;7;MT12;800;2:06.37;;de Souza Santos;Sivaldo;BRA;1991;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT13;800;2:01.86;;Neri;Nicholas;CAN;1998;CAN;toronto;2026-07-07;Male;Outdoor
 PAL;7;MT20;800;1:54.70;;Barber;Michael;CAN;2000;CAN;Vancouver;2026-06-27;Male;Outdoor
 PAL;7;MT34;800;1:38.43;;Smeenk;Austin;CAN;1997;SUI;Nottwil;2026-05-21;Male;Outdoor
@@ -60,22 +66,23 @@ PAL;7;MT51;800;2:38.45;;Navarro Sanchez;Edgar Cesareo;MEX;1971;SUI;Arbon;2026-05
 PAL;7;MT52;800;;;Rigo;Isaiah;USA;1999;USA;Spokane;2026-06-14;Male;Outdoor
 PAL;7;MT53;800;1:32.27;;Lakatos;Brent;CAN;1980;SUI;Nottwil;2026-05-21;Male;Outdoor
 PAL;7;MT54;800;1:30.91;;Romanchuk;Daniel;USA;1998;USA;New York;2026-07-24;Male;Outdoor
-PAL;7;MT11;1K5;4:11.57;;Caicedo;Jimmy;ECU;1997;COL;Valledupar;2026-07-15;Male;Outdoor
-PAL;7;MT12;1K5;4:01.64;;Oliveira Da Silva;Jean;BRA;1998;BRA;São Paulo;2026-08-13;Male;Outdoor
+PAL;7;MT11;1K5;4:00.11;;Jacques;Yeltsin;BRA;1991;UZB;Tashkent;2026-11-03;Male;Outdoor
+PAL;7;MT12;1K5;3:56.19;;Oliveira Da Silva;Jean;BRA;1998;BRA;São Paulo;2026-11-12;Male;Outdoor
 PAL;7;MT13;1K5;3:41.65;;Gomez;Joel;USA;2003;USA;Portland;2026-06-20;Male;Outdoor
 PAL;7;MT20;1K5;3:52.73;;Brannigan;Michael;USA;1996;USA;Portland;2026-06-20;Male;Outdoor
 PAL;7;MT34;1K5;3:12.31;;Smeenk;Austin;CAN;1997;SUI;Arbon;2026-05-16;Male;Outdoor
-PAL;7;MT37;1K5;5:20.78;;Coelho Da Silva;Francisco Daniel;BRA;1989;BRA;São Paulo;2026-08-13;Male;Outdoor
+PAL;7;MT37;1K5;4:43.97;;de Macedo;David Benedito;BRA;1984;BRA;São Paulo;2026-11-12;Male;Outdoor
 PAL;7;MT38;1K5;4:02.37;;Stanley;Liam;CAN;1997;CAN;Coquitlam;2026-05-30;Male;Outdoor
 PAL;7;MT46;1K5;3:52.69;;Upshaw;Tahmar;USA;2004;USA;Los Angeles;2026-06-13;Male;Outdoor
 PAL;7;MT52;1K5;3:52.00;;Perez Juarez;Leonardo De Jesus;MEX;1993;SUI;Arbon;2026-05-16;Male;Outdoor
 PAL;7;MT53;1K5;2:46.60;;Lakatos;Brent;CAN;1980;SUI;Nottwil;2026-05-23;Male;Outdoor
 PAL;7;MT54;1K5;2:47.77;;de Melo;Leonardo;BRA;1995;SUI;Nottwil;2026-05-23;Male;Outdoor
 PAL;7;MT11;5K0;15:09.39;;Jacques;Yeltsin;BRA;1991;BRA;São Paulo;2026-08-14;Male;Outdoor
-PAL;7;MT12;5K0;15:05.68;;Moreta Criollo;Sixto Roman;ECU;1992;USA;ORLANDO;2026-03-21;Male;Outdoor
+PAL;7;MT12;5K0;14:32.92;;Oliveira Da Silva;Jean;BRA;1998;UZB;Tashkent;2026-11-02;Male;Outdoor
 PAL;7;MT13;5K0;15:23.73;;Gomez;Joel;USA;2003;USA;New York;2026-07-23;Male;Outdoor
 PAL;7;MT20;5K0;14:47.26;;Brannigan;Michael;USA;1996;USA;New York;2026-07-23;Male;Outdoor
 PAL;7;MT34;5K0;16:30.70;;Powell;Weston;USA;2008;USA;San Antonio;2026-04-24;Male;Outdoor
+PAL;7;MT37;5K0;18:54.07;;de Macedo;David Benedito;BRA;1984;BRA;São Paulo;2026-11-14;Male;Outdoor
 PAL;7;MT53;5K0;9:29.13;;Lakatos;Brent;CAN;1980;SUI;Arbon;2026-05-17;Male;Outdoor
 PAL;7;MT54;5K0;9:49.63;;de Melo;Leonardo;BRA;1995;SUI;Nottwil;2026-05-22;Male;Outdoor
 PAL;7;MT54;10K;23:12.37;;Jimenez-Vergara;Miguel;USA;2000;SUI;Arbon;2026-05-16;Male;Outdoor
@@ -87,7 +94,7 @@ PAL;7;MT53;HAM;47:20.0;;Siemann;Brian;USA;1989;USA;Chicago;2026-06-07;Male;Outdo
 PAL;7;MT54;HAM;41:54.0;;Romanchuk;Daniel;USA;1998;USA;Chicago;2026-06-07;Male;Outdoor
 PAL;7;MT11;MAR;2:37:45;;Perez Ccasa;Daniel;PER;1994;PER;Lima;2026-05-24;Male;Outdoor
 PAL;7;MT12;MAR;2:35:17;;de Souza Santos;Sivaldo;BRA;1991;NED;Amsterdam;2026-10-18;Male;Outdoor
-PAL;7;MT52;MAR;2:20:41;;Holowat Jr;Norbert;USA;1997;USA;Duluth;2026-06-20;Male;Outdoor
+PAL;7;MT52;MAR;2:08:24;;Torres Ortiz;Cristian Eduardo;COL;1981;JPN;Oita;2026-11-15;Male;Outdoor
 PAL;7;MT53;MAR;1:34:28;;Aguilar Zepeda;Fidel Arnoldo;MEX;1977;USA;Boston;2026-04-20;Male;Outdoor
 PAL;7;MT54;MAR;1:22:44;;Romanchuk;Daniel;USA;1998;USA;Boston;2026-04-20;Male;Outdoor
 PAL;7;MT42;HOC;1.87;;Astacio;Wagner;DOM;2003;COL;Cali;2026-09-17;Male;Outdoor
@@ -99,7 +106,7 @@ PAL;7;MT11;WEI;4.49;0.8;Olguin Zubiran;Angel Guadalupe;MEX;2000;MEX;Tlaxcala;202
 PAL;7;MT12;WEI;6.06;-0.9;Escobar Diaz;Jhon Deybi;COL;2009;COL;Cali;2026-09-19;Male;Outdoor
 PAL;7;MT20;WEI;7.24;0.3;Vucsics;Noah;CAN;2000;CAN;Calgary;2026-05-09;Male;Outdoor
 PAL;7;MT35;WEI;2.77;0.4;Alvarez Pina;Abraham;MEX;2008;MEX;Tlaxcala;2026-07-21;Male;Outdoor
-PAL;7;MT36;WEI;5.81;2.0;Parreira Da Silva;Rodrigo;BRA;1994;COL;Valledupar;2026-07-13;Male;Outdoor
+PAL;7;MT36;WEI;5.87;-2.0;Parreira Da Silva;Rodrigo;BRA;1994;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MT37;WEI;6.51;1.4;Evangelista Cardoso;Mateus;BRA;1994;COL;Valledupar;2026-07-14;Male;Outdoor
 PAL;7;MT38;WEI;6.79;0.7;de Oliveira Viana;Leandro;BRA;2005;COL;Valledupar;2026-07-14;Male;Outdoor
 PAL;7;MT42;WEI;2.88;-0.8;Marin Ferrer;Diego Rodrigo;PER;2002;COL;Cali;2026-09-20;Male;Outdoor
@@ -111,21 +118,23 @@ PAL;7;MT63;WEI;6.2;1.2;Jackson;Desmond;USA;1999;USA;New York;2026-07-24;Male;Out
 PAL;7;MT64;WEI;7.84;1.4;Loccident;Derek;USA;1998;USA;Chula Vista;2026-07-05;Male;Outdoor
 PAL;7;MF11;KUG;12.23;;Bracho;Franklin Rafael;VEN;1983;COL;Valledupar;2026-07-13;Male;Outdoor
 PAL;7;MF12;KUG;15.31;;Huhta;Devin;USA;1984;USA;Chula Vista;2026-07-05;Male;Outdoor
+PAL;7;MF13;KUG;10.2;;Silva de Souza;Jorge Luiz;BRA;1978;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MF20;KUG;16.36;;Congo Villalba;Jordi Patricio;ECU;1996;COL;Cali;2026-09-17;Male;Outdoor
 PAL;7;MF32;KUG;7.6;;Escalante Martin;Pedro Antonio;MEX;2002;MEX;Tlaxcala;2026-07-23;Male;Outdoor
 PAL;7;MF33;KUG;8.39;;Ortega Campos;Gertrudis;PAN;1973;MEX;Tlaxcala;2026-07-22;Male;Outdoor
 PAL;7;MF34;KUG;12.05;;Valencia;Mauricio;COL;1987;UAE;Dubai;2026-02-10;Male;Outdoor
 PAL;7;MF35;KUG;15.95;;Urra;Hernan Emanuel;ARG;1996;MEX;Tlaxcala;2026-07-22;Male;Outdoor
-PAL;7;MF36;KUG;14.94;;Ruiz Castro;Jose Roman;MEX;1988;COL;Cali;2026-09-18;Male;Outdoor
+PAL;7;MF36;KUG;12.54;;Santos Da Silva;Rivander;BRA;1994;BRA;São Paulo;2026-08-14;Male;Outdoor
 PAL;7;MF37;KUG;15.32;;Enriquez Gonzalez;Bryan Leonel;MEX;1998;COL;Cali;2026-09-18;Male;Outdoor
 PAL;7;MF38;KUG;12.99;;Pires Mathias;Andre Luiz;BRA;2006;BRA;São Paulo;2026-08-14;Male;Outdoor
 PAL;7;MF40;KUG;10.0;;Sanchez Vega;Ruben Nahum;MEX;2001;MEX;Tlaxcala;2026-07-23;Male;Outdoor
 PAL;7;MF41;KUG;11.9;;Landry;Hagan;USA;1994;USA;Chula Vista;2026-07-05;Male;Outdoor
 PAL;7;MF42;KUG;14.45;;Roberto Floriani;Edenilson;BRA;1990;BRA;São Paulo;2026-08-14;Male;Outdoor
 PAL;7;MF46;KUG;15.83;;Stewart;Greg;CAN;1986;CAN;Ottawa;2026-06-19;Male;Outdoor
+PAL;7;MF52;KUG;9.31;;Rocha;Andre;BRA;1977;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MF53;KUG;6.0;;Zamudio Arenas;Alain Michaell;MEX;1991;MEX;Tlaxcala;2026-07-24;Male;Outdoor
 PAL;7;MF54;KUG;11.61;;Salinas Ventura;Johnatan Abel;MEX;1984;MEX;Tlaxcala;2026-07-23;Male;Outdoor
-PAL;7;MF55;KUG;11.39;;Santos;Wallace;BRA;1984;BRA;Sao Paulo;2026-06-12;Male;Outdoor
+PAL;7;MF55;KUG;11.73;;Santos;Wallace;BRA;1984;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MF56;KUG;11.32;;Batista dos Santos;Claudiney;BRA;1978;BRA;Sao Paulo;2026-06-12;Male;Outdoor
 PAL;7;MF57;KUG;15.07;;Paulino dos Santos;Thiago;BRA;1985;BRA;São Paulo;2026-08-13;Male;Outdoor
 PAL;7;MF63;KUG;11.5;;Leal;Victor Eduardo;COL;1986;COL;Valledupar;2026-07-15;Male;Outdoor
@@ -137,13 +146,14 @@ PAL;4;MF43;DIS;56.82;;Stewart;Akeem;TTO;1992;GBR;Glasgow;2026-07-29;Male;Outdoor
 PAL;7;MF44;DIS;58.0;;Mosquera Neira;Andres Felipe;COL;1985;MAR;Rabat;2026-04-23;Male;Outdoor
 PAL;7;MF51;DIS;7.85;;Martinez Guzman;Bladimir;COL;1990;COL;Cali;2026-09-17;Male;Outdoor
 PAL;7;MF52;DIS;20.35;;Rocha;Andre;BRA;1977;BRA;Sao Paulo;2026-04-02;Male;Outdoor
-PAL;7;MF54;DIS;16.7;;Gutierrez;Eduardo;PAN;1980;COL;Cali;2026-09-17;Male;Outdoor
+PAL;7;MF54;DIS;21.67;;Argote Garcia;Diego Andres;COL;1984;COL;CALI;2026-11-21;Male;Outdoor
 PAL;7;MF55;DIS;38.01;;Murillo;Cristofer;PAN;1996;COL;Cali;2026-09-17;Male;Outdoor
 PAL;7;MF56;DIS;43.02;;Batista dos Santos;Claudiney;BRA;1978;BRA;São Paulo;2026-08-14;Male;Outdoor
 PAL;7;MF57;DIS;42.45;;Paulino dos Santos;Thiago;BRA;1985;MAR;Rabat;2026-04-24;Male;Outdoor
 PAL;7;MF63;DIS;34.88;;Leal;Victor Eduardo;COL;1986;COL;Cali;2026-09-18;Male;Outdoor
 PAL;7;MF64;DIS;62.43;;Campbell;Jeremy;USA;1987;USA;Ramona;2026-04-12;Male;Outdoor
-PAL;7;MF12;SPE;41.81;;Guerrero Duran;Gustavo Adolfo;COL;1983;COL;Valledupar;2026-07-15;Male;Outdoor
+PAL;7;MF11;SPE;31.16;;Brito de Souza Figueiredo;Alessandro;BRA;1987;BRA;São Paulo;2026-11-13;Male;Outdoor
+PAL;7;MF12;SPE;44.88;;de Souza Moura;Brendow Christian;BRA;1995;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MF13;SPE;59.33;;Aguilera Cruz;Ulicer;CUB;1989;TUN;Tunis;2026-06-17;Male;Outdoor
 PAL;7;MF33;SPE;19.53;;Ortega Campos;Gertrudis;PAN;1973;COL;Cali;2026-09-17;Male;Outdoor
 PAL;7;MF34;SPE;38.34;;Valencia;Mauricio;COL;1987;COL;Valledupar;2026-07-15;Male;Outdoor
@@ -155,7 +165,7 @@ PAL;7;MF42;SPE;58.58;;Roberto Floriani;Edenilson;BRA;1990;BRA;Sao Paulo;2026-04-
 PAL;7;MF43;SPE;24.98;;Sostre Arroyo;Luis Alexander;PUR;2010;COL;Cali;2026-09-20;Male;Outdoor
 PAL;7;MF44;SPE;42.44;;Arce Cruz;Edson Isaac;MEX;2002;MEX;Tlaxcala;2026-07-23;Male;Outdoor
 PAL;7;MF46;SPE;58.35;;Gabriel Buenaventura;Eliezer;MEX;1998;MEX;Tlaxcala;2026-07-21;Male;Outdoor
-PAL;7;MF52;SPE;11.82;;Freitas;Cleiton;BRA;1991;BRA;São Paulo;2026-08-13;Male;Outdoor
+PAL;7;MF52;SPE;12.78;;Freitas;Cleiton;BRA;1991;BRA;São Paulo;2026-11-12;Male;Outdoor
 PAL;7;MF53;SPE;9.92;;Altamirano Lazaro;Ramses;MEX;2006;MEX;Tlaxcala;2026-07-22;Male;Outdoor
 PAL;7;MF54;SPE;26.21;;Rodrigues;Jose;BRA;1970;BRA;Sao Paulo;2026-06-12;Male;Outdoor
 PAL;7;MF55;SPE;33.62;;Saenz Arredondo;Franklyn Esneyder;COL;2004;COL;Cali;2026-09-20;Male;Outdoor
@@ -163,6 +173,7 @@ PAL;7;MF56;SPE;40.18;;Batista dos Santos;Claudiney;BRA;1978;BRA;Sao Paulo;2026-0
 PAL;7;MF57;SPE;49.08;;Lins Nobre;Cicero Valdiran;BRA;1992;BRA;São Paulo;2026-08-13;Male;Outdoor
 PAL;7;MF63;SPE;35.95;;Abarca;Dalessandro;CRC;2009;COL;Cali;2026-09-20;Male;Outdoor
 PAL;7;MF64;SPE;49.42;;Soto Mina;Tomas Felipe;COL;2007;MAR;Rabat;2026-04-25;Male;Outdoor
+PAL;7;MF31;KEU;22.39;;Da Silva;Rafael Mateus;BRA;1986;BRA;São Paulo;2026-11-13;Male;Outdoor
 PAL;7;MF32;KEU;22.47;;Escalante Martin;Pedro Antonio;MEX;2002;MEX;Tlaxcala;2026-07-22;Male;Outdoor
 PAL;7;MF51;KEU;32.25;;Ramos Hernandez;Mario Santana;MEX;1981;COL;Cali;2026-09-17;Male;Outdoor
 PAL;7;WT11;100;0:12.03;0.7;Geber dos Santos;Jerusa;BRA;1982;BRA;São Paulo;2026-08-13;Female;Outdoor
@@ -203,28 +214,32 @@ PAL;7;WT12;400;0:56.07;;Gomes de Aguiar;Lorraine;BRA;1997;COL;Valledupar;2026-07
 PAL;7;WT13;400;0:56.28;;Soares Da Silva;Rayane;BRA;1997;BRA;São Paulo;2026-08-13;Female;Outdoor
 PAL;7;WT20;400;0:54.79;;Vera Colina;Leonela Coromoto;VEN;2004;COL;Valledupar;2026-07-13;Female;Outdoor
 PAL;7;WT34;400;0:57.72;;Williamson;Linden;USA;2001;USA;New York;2026-07-23;Female;Outdoor
+PAL;7;WT35;400;1:11.71;;Lima de Araujo;Maria Clara;BRA;2011;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WT36;400;1:24.48;;Marquez Montiel;Gilda Guadalupe;MEX;1993;MEX;Tlaxcala;2026-07-24;Female;Outdoor
 PAL;7;WT37;400;1:08.97;;Dortone;Riley;USA;2006;USA;New York;2026-07-24;Female;Outdoor
 PAL;7;WT38;400;0:56.60;;Palomeque Moreno;Karen Tatiana;COL;1994;COL;Valledupar;2026-07-13;Female;Outdoor
 PAL;7;WT46;400;1:09.34;;Villanueva Padilla;Bettsy Janine;COL;2003;COL;Valledupar;2026-07-13;Female;Outdoor
-PAL;7;WT47;400;0:57.49;;Augusto Da Silva;Maria Clara;BRA;2004;BRA;Sao Paulo;2026-06-12;Female;Outdoor
+PAL;7;WT47;400;0:57.17;;Augusto Da Silva;Maria Clara;BRA;2004;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WT53;400;0:54.93;;Lewis;Jessica Cooper;BER;1993;SUI;Nottwil;2026-05-22;Female;Outdoor
 PAL;7;WT54;400;0:50.05;;McFadden;Tatyana;USA;1989;SUI;Arbon;2026-05-14;Female;Outdoor
 PAL;7;WT64;400;1:15.96;;Chavez;Chloe;USA;2006;USA;Edmond;2026-06-13;Female;Outdoor
 PAL;7;WT72;400;1:19.28;;Almeida dos Santos;Edileusa;BRA;1966;BRA;Sao Paulo;2026-04-01;Female;Outdoor
+PAL;7;WT11;800;2:32.70;;Muller;Camila;BRA;1994;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WT12;800;3:18.03;;de La Cruz;Darlenys;DOM;2001;SUI;Nottwil;2026-05-21;Female;Outdoor
+PAL;7;WT20;800;2:20.84;;Matos Cordeiro;Suzany;BRA;2003;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WT34;800;1:57.07;;Williamson;Linden;USA;2001;USA;New York;2026-07-24;Female;Outdoor
 PAL;7;WT36;800;3:22.33;;Burbach;Cristina;USA;1974;CZE;Olomouc;2026-07-02;Female;Outdoor
 PAL;7;WT53;800;2:01.69;;Hoang;Yen;USA;1997;USA;New York;2026-07-24;Female;Outdoor
 PAL;7;WT54;800;1:41.14;;McFadden;Tatyana;USA;1989;SUI;Nottwil;2026-05-21;Female;Outdoor
-PAL;7;WT11;1K5;4:58.73;;Muller;Camila;BRA;1994;BRA;São Paulo;2026-08-13;Female;Outdoor
-PAL;7;WT12;1K5;4:44.23;;Osorio;Francy;COL;1983;COL;Cali;2026-09-17;Female;Outdoor
+PAL;7;WT11;1K5;4:55.73;;Mamani Quispe;Neri Roxana;PER;1998;COL;CALI;2026-11-21;Female;Outdoor
+PAL;7;WT12;1K5;4:38.75;;Osorio;Francy;COL;1983;COL;CALI;2026-11-21;Female;Outdoor
 PAL;7;WT13;1K5;4:23.13;;Corso;Liza;USA;2003;USA;Nashville;2026-05-01;Female;Outdoor
 PAL;7;WT20;1K5;4:32.66;;Da Silva Barros;Antonia Keyla;BRA;1994;BRA;Sao Paulo;2026-04-01;Female;Outdoor
 PAL;7;WT34;1K5;4:09.38;;Houston;Eva;USA;2001;SUI;Nottwil;2026-05-23;Female;Outdoor
 PAL;7;WT36;1K5;6:59.84;;Burbach;Cristina;USA;1974;CZE;Olomouc;2026-07-03;Female;Outdoor
 PAL;7;WT53;1K5;3:50.31;;Hoang;Yen;USA;1997;USA;Champaign;2026-06-30;Female;Outdoor
 PAL;7;WT54;1K5;3:04.49;;McFadden;Tatyana;USA;1989;SUI;Nottwil;2026-05-23;Female;Outdoor
+PAL;7;WT13;5K0;23:52.02;;Lemos;Bruna;BRA;1997;BRA;São Paulo;2026-11-14;Female;Outdoor
 PAL;7;WT20;5K0;17:02.50;;Bounds;Kaitlin;USA;1991;USA;Portland;2026-06-20;Female;Outdoor
 PAL;7;WT36;5K0;23:03.87;;Burbach;Cristina;USA;1974;CZE;Olomouc;2026-07-03;Female;Outdoor
 PAL;7;WT54;5K0;11:00.34;;McFadden;Tatyana;USA;1989;SUI;Nottwil;2026-05-22;Female;Outdoor
@@ -240,14 +255,14 @@ PAL;7;WT12;MAR;3:09:07;;de Jesus Santos;Edneusa;BRA;1976;ARG;Buenos Aires;2026-0
 PAL;7;WT34;MAR;2:20:54;;Houston;Eva;USA;2001;USA;Chicago;2026-10-11;Female;Outdoor
 PAL;7;WT53;MAR;1:54:38;;Stein;Chelsea;USA;2003;USA;Boston;2026-04-20;Female;Outdoor
 PAL;7;WT54;MAR;1:36:43;;McFadden;Tatyana;USA;1989;USA;Boston;2026-04-20;Female;Outdoor
-PAL;7;WT11;WEI;4.49;1.9;Casse;Sofia Valentina;ARG;2006;MEX;Tlaxcala;2026-07-21;Female;Outdoor
+PAL;7;WT11;WEI;4.61;-0.1;de Oliveira Correa;Alice;BRA;1996;BRA;São Paulo;2026-11-12;Female;Outdoor
 PAL;7;WT12;WEI;5.03;0.6;Cerrudo;Candela;ARG;2000;ARG;Buenos Aires;2026-06-13;Female;Outdoor
 PAL;7;WT13;WEI;4.5;1.8;Tighe;Addison;USA;2001;USA;Ann Arbor;2026-06-27;Female;Outdoor
 PAL;7;WT20;WEI;6.03;0.7;Cassiano Da Silva;Zileide;BRA;1998;BRA;São Paulo;2026-08-14;Female;Outdoor
 PAL;7;WT36;WEI;3.43;-1.8;Hwang;Kate;USA;1980;USA;Cottleville;2026-05-16;Female;Outdoor
 PAL;7;WT37;WEI;3.73;1.7;Beaudoin;Margaret;USA;2000;USA;Willamette;2026-06-07;Female;Outdoor
 PAL;7;WT38;WEI;5.51;0.0;Mejia Morales;Angie Nicoll;COL;2009;ESP;Basauri;2026-05-31;Female;Outdoor
-PAL;7;WT42;WEI;3.81;1.7;Da Silva;Ana Claudia Maria;BRA;1987;BRA;Sao Paulo;2026-04-02;Female;Outdoor
+PAL;7;WT42;WEI;3.89;0.2;Da Silva;Ana Claudia Maria;BRA;1987;BRA;São Paulo;2026-11-12;Female;Outdoor
 PAL;7;WT44;WEI;4.89;1.6;Carey;Annie;USA;2004;USA;New York;2026-07-23;Female;Outdoor
 PAL;7;WT46;WEI;6.1;-2.3;Rodriguez;Kiara;ECU;2002;COL;Valledupar;2026-07-15;Female;Outdoor
 PAL;7;WT47;WEI;5.15;0.1;Abreu Da Silva;Clariene;BRA;1989;BRA;São Paulo;2026-08-14;Female;Outdoor
@@ -256,8 +271,9 @@ PAL;7;WT63;WEI;4.07;-2.0;Marcusen;Lindi;USA;1996;USA;New York;2026-07-23;Female;
 PAL;7;WT64;WEI;5.47;2.0;Hatz;B;USA;2000;USA;Chula Vista;2026-07-05;Female;Outdoor
 PAL;7;WF11;KUG;10.5;;Campos;Izabela;BRA;1981;COL;Valledupar;2026-07-12;Female;Outdoor
 PAL;7;WF12;KUG;5.94;;Tillner Galeano;Melissa Nair;PAR;2000;COL;Valledupar;2026-07-12;Female;Outdoor
+PAL;7;WF13;KUG;9.67;;Da Silva De Azevedo;Jenifer Cristian;BRA;1997;BRA;São Paulo;2026-11-12;Female;Outdoor
 PAL;7;WF20;KUG;14.61;;Mendes;Anais;ECU;2000;COL;Cali;2026-09-17;Female;Outdoor
-PAL;7;WF32;KUG;8.31;;Brito Oliveira;Wanna Helena;BRA;1996;BRA;Sao Paulo;2026-06-12;Female;Outdoor
+PAL;7;WF32;KUG;8.41;;Brito Oliveira;Wanna Helena;BRA;1996;BRA;São Paulo;2026-11-12;Female;Outdoor
 PAL;7;WF33;KUG;8.55;;Cota Vera;Gilda Guadalupe;MEX;1989;USA;Tempe;2026-05-29;Female;Outdoor
 PAL;7;WF34;KUG;7.51;;Mejias Viloria;Wendis;VEN;2001;COL;Valledupar;2026-07-14;Female;Outdoor
 PAL;7;WF35;KUG;8.67;;Oliveira Da Nobrega;Marivana;BRA;1990;BRA;Sao Paulo;2026-06-12;Female;Outdoor
@@ -269,30 +285,32 @@ PAL;7;WF41;KUG;10.02;;Bolton;Charlotte;CAN;2003;CAN;Toronto;2026-06-30;Female;Ou
 PAL;7;WF44;KUG;12.06;;Heyison;Samantha;USA;2005;USA;Durham;2026-04-11;Female;Outdoor
 PAL;7;WF46;KUG;12.79;;Malkamaki;Noelle;USA;2001;USA;New York;2026-07-25;Female;Outdoor
 PAL;7;WF52;KUG;3.76;;Ens;Nikita;CAN;1988;CAN;Saskatoon;2026-06-13;Female;Outdoor
-PAL;7;WF53;KUG;7.22;;Rodrigues Gomes;Elizabeth;BRA;1965;MAR;Rabat;2026-04-23;Female;Outdoor
-PAL;7;WF54;KUG;5.65;;Sousa;Poliana;BRA;1986;BRA;Sao Paulo;2026-06-12;Female;Outdoor
+PAL;7;WF53;KUG;7.56;;Rodrigues Gomes;Elizabeth;BRA;1965;UZB;Tashkent;2026-11-02;Female;Outdoor
+PAL;7;WF54;KUG;6.07;;Sousa;Poliana;BRA;1986;BRA;São Paulo;2026-11-12;Female;Outdoor
 PAL;7;WF55;KUG;6.81;;Castano Salazar;Erica Maria;COL;1985;COL;Cali;2026-02-26;Female;Outdoor
 PAL;7;WF56;KUG;7.02;;Contreras Roman;Kenia Marlenne;MEX;1997;MEX;Tlaxcala;2026-07-21;Female;Outdoor
 PAL;7;WF57;KUG;10.35;;Ortiz Hernandez;Maria De Los Angeles;MEX;1973;COL;Cali;2026-09-20;Female;Outdoor
 PAL;7;WF63;KUG;5.31;;Soto Cruz;Arianna Sophia;PUR;2007;MEX;Tlaxcala;2026-07-21;Female;Outdoor
 PAL;7;WF64;KUG;10.1;;Silva Araujo;Fabia Mayra;BRA;1993;BRA;São Paulo;2026-08-13;Female;Outdoor
 PAL;7;WF11;DIS;37.17;;Campos;Izabela;BRA;1981;COL;Valledupar;2026-07-14;Female;Outdoor
+PAL;7;WF13;DIS;23.98;;Da Silva De Azevedo;Jenifer Cristian;BRA;1997;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WF32;DIS;13.8;;Manigo;Peyton;USA;2006;USA;Ann Arbor;2026-06-26;Female;Outdoor
 PAL;7;WF33;DIS;17.34;;Cota Vera;Gilda Guadalupe;MEX;1989;USA;Tempe;2026-05-29;Female;Outdoor
 PAL;7;WF35;DIS;11.15;;Alejo Hernandez;Guadalupe Nayeli;MEX;2000;USA;Tempe;2026-05-29;Female;Outdoor
+PAL;7;WF36;DIS;31.03;;Rotela;Araceli;ARG;2004;ARG;Ciudad de Buenos Aires;2026-10-24;Female;Outdoor
 PAL;7;WF37;DIS;26.98;;Cohen Epieyu;Yomaira De Jesus;VEN;1982;COL;Valledupar;2026-07-13;Female;Outdoor
 PAL;7;WF38;DIS;39.54;;Saldarriaga Hernandez;Xiomara;COL;2004;ESP;L´Hospitalet de Llobregat, Barcelona;2026-05-16;Female;Outdoor
 PAL;7;WF40;DIS;23.99;;Mejia Hernandez;Pauleth;MEX;2004;COL;Cali;2026-09-17;Female;Outdoor
 PAL;7;WF41;DIS;28.71;;Bolton;Charlotte;CAN;2003;CAN;Ottawa;2026-06-20;Female;Outdoor
 PAL;7;WF44;DIS;41.85;;Machado Plata;Osiris Aneth;MEX;2004;COL;Cali;2026-09-17;Female;Outdoor
-PAL;7;WF46;DIS;23.46;;Montejano;Ariel;USA;2007;USA;Chula Vista;2026-06-20;Female;Outdoor
+PAL;7;WF46;DIS;32.01;;Pereira Soares;Sueli;BRA;2004;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WF51;DIS;14.37;;Mitchell;Cassie;USA;1981;CZE;Olomouc;2026-07-03;Female;Outdoor
 PAL;7;WF52;DIS;7.14;;Ens;Nikita;CAN;1988;CAN;Regina;2026-05-09;Female;Outdoor
 PAL;7;WF53;DIS;17.02;;Rodrigues Gomes;Elizabeth;BRA;1965;BRA;Sao Paulo;2026-06-12;Female;Outdoor
 PAL;7;WF54;DIS;12.73;;Torres Martinez;Yanive;COL;1979;COL;Cali;2026-09-17;Female;Outdoor
 PAL;7;WF55;DIS;27.81;;Guerrero Cazares;Rosa Maria;MEX;1984;COL;Cali;2026-09-17;Female;Outdoor
 PAL;7;WF56;DIS;19.91;;Contreras Roman;Kenia Marlenne;MEX;1997;USA;Tempe;2026-05-29;Female;Outdoor
-PAL;7;WF57;DIS;28.27;;Estrada Bernal;Floralia;MEX;1990;COL;Cali;2026-09-18;Female;Outdoor
+PAL;7;WF57;DIS;28.28;;Da Silva;Julyana Cristina;BRA;1996;BRA;São Paulo;2026-11-13;Female;Outdoor
 PAL;7;WF64;DIS;33.73;;Heims;Jessica;USA;1998;USA;Des Moines;2026-04-24;Female;Outdoor
 PAL;7;WF12;SPE;24.56;;Osorio;Isabel;COL;1983;COL;Cali;2026-09-19;Female;Outdoor
 PAL;7;WF13;SPE;37.7;;Renneberg;Ashlyn;CAN;2005;CAN;Calgary;2026-07-25;Female;Outdoor
@@ -306,10 +324,10 @@ PAL;7;WF52;SPE;6.48;;Ens;Nikita;CAN;1988;CAN;Saskatoon;2026-06-13;Female;Outdoor
 PAL;7;WF53;SPE;13.46;;Rodrigues Gomes;Elizabeth;BRA;1965;BRA;Sao Paulo;2026-04-02;Female;Outdoor
 PAL;7;WF54;SPE;16.74;;Salazar Rodriguez;Alondra;MEX;1996;MEX;Tlaxcala;2026-07-22;Female;Outdoor
 PAL;7;WF55;SPE;21.36;;Navarro Hernandez;Maria Guadalupe;MEX;2006;MEX;Tlaxcala;2026-07-24;Female;Outdoor
-PAL;7;WF56;SPE;23.09;;Rocha Machado;Raissa;BRA;1996;BRA;São Paulo;2026-08-14;Female;Outdoor
+PAL;7;WF56;SPE;23.19;;Rocha Machado;Raissa;BRA;1996;BRA;São Paulo;2026-11-14;Female;Outdoor
 PAL;7;WF57;SPE;16.17;;Gardner;Christy;USA;1982;USA;Tempe;2026-05-30;Female;Outdoor
 PAL;7;WF62;SPE;22.28;;Rosenthal;Lillian;USA;2007;USA;Appleton;2026-05-01;Female;Outdoor
 PAL;7;WF64;SPE;16.69;;Chavez;Chloe;USA;2006;USA;Edmond;2026-06-13;Female;Outdoor
-PAL;7;WF32;KEU;27.19;;Boscolo Castilho Goncalv;Giovanna;BRA;2002;BRA;Sao Paulo;2026-04-01;Female;Outdoor
+PAL;7;WF32;KEU;29.41;;Brito Oliveira;Wanna Helena;BRA;1996;UZB;Tashkent;2026-11-02;Female;Outdoor
 PAL;7;WF51;KEU;20.79;;Mitchell;Cassie;USA;1981;USA;Tempe;2026-05-30;Female;Outdoor
 PAL;7;X;4X1;0:51.14;;Argentina;;ARG;;COL;Valledupar;2026-07-15;;Outdoor

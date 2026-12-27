@@ -17,7 +17,7 @@ PAR;5;MT47;100;0:10.68;0.1;Shi;Kangjun;CHN;2002;IND;New Delhi;2025-09-27;Male;Ou
 PAR;5;MT51;100;0:21.93;0.5;Alshook;Mohamed;BRN;1991;UAE;Dubai;2023-02-27;Male;Outdoor
 PAR;5;MT52;100;0:16.56;0.9;Sato;Tomoki;JPN;1989;SUI;Nottwil;2026-05-23;Male;Outdoor
 PAR;5;MT53;100;0:14.20;0.8;Paeyo;Pongsakorn;THA;1996;JPN;Tokyo;2021-09-01;Male;Outdoor
-PAR;5;MT54;100;0:13.54;0.9;Paeng-Nuea;Athiwat;THA;2002;SUI;Nottwil;2026-05-23;Male;Outdoor
+PAR;5;MT54;100;0:13.49;0.5;Paeng-Nuea;Athiwat;THA;2002;JPN;Nagoya, Aichi Prefecture;2026-10-20;Male;Outdoor
 PAR;5;MT62;100;0:12.64;1.2;Seapla;Jafa;THA;1984;SUI;Nottwil;2022-05-27;Male;Outdoor
 PAR;5;MT63;100;0:12.59;-0.3;Khamta;Phalathip;THA;2008;IND;New Delhi;2025-10-05;Male;Outdoor
 PAR;5;MT64;100;0:11.11;-0.3;Oshima;Kengo;JPN;2000;JPN;Nagoya;2026-05-16;Male;Outdoor
@@ -45,8 +45,7 @@ PAR;5;MT63;200;0:26.64;-0.3;Yamamoto;Atsushi;JPN;1982;JPN;Osaka City;2019-06-01;
 PAR;5;MT64;200;0:22.76;0.4;Oshima;Kengo;JPN;2000;JPN;Nagoya;2026-05-17;Male;Outdoor
 PAR;5;MT11;400;0:51.25;;Ayade;Mohammed;IRQ;1999;FRA;Paris;2024-09-01;Male;Outdoor
 PAR;5;MT12;400;0:48.57;;Sun;Qichao;CHN;1994;BRA;Rio de Janeiro;2016-09-09;Male;Outdoor
-PAR;5;MT13;400;0:47.79;;Fukunaga;Ryota;JPN;1998;FRA;Paris;2023-07-14;Male;Outdoor
-PAR;5;MT13;400;0:47.79;;Fukunaga;Ryota;JPN;1998;FRA;Paris;2023-07-15;Male;Outdoor
+PAR;5;MT13;400;0:46.24;;Jang;Minho;KOR;1997;JPN;Nagoya, Aichi Prefecture;2026-10-23;Male;Outdoor
 PAR;5;MT20;400;0:47.43;;Nor Azmi;Muhammad Ammar Aiman;MAS;2002;FRA;Paris;2024-06-14;Male;Outdoor
 PAR;5;MT33;400;0:57.05;;Almutairi;Ahmad;KUW;1994;UAE;Sharjah;2023-02-22;Male;Outdoor
 PAR;5;MT34;400;0:47.94;;Rattana;Chaiwat;THA;1996;IND;New Delhi;2025-09-28;Male;Outdoor
@@ -54,7 +53,7 @@ PAR;5;MT35;400;1:08.00;;Choi;Chang-Jin;KOR;1973;KOR;ChunAn;2003-05-15;Male;Outdo
 PAR;5;MT36;400;0:53.63;;Matsumoto;Takeru;JPN;2001;FRA;Paris;2024-09-03;Male;Outdoor
 PAR;5;MT37;400;0:53.14;;Freitas;Teofilo;TLS;1993;INA;Jakarta;2018-10-10;Male;Outdoor
 PAR;5;MT38;400;0:50.27;;Hu;Jianwen;CHN;1987;BRA;Rio de Janeiro;2016-09-17;Male;Outdoor
-PAR;5;MT44;400;0:52.81;;Alsana;Nour;KSA;1984;CHN;Hangzhou;2023-10-24;Male;Outdoor
+PAR;5;MT44;400;0:52.28;;;Sandeep;IND;2001;JPN;Nagoya, Aichi Prefecture;2026-10-23;Male;Outdoor
 PAR;5;MT45;400;0:52.83;;Sambongi;Yuya;JPN;2001;UAE;Dubai;2022-03-24;Male;Outdoor
 PAR;5;MT47;400;0:48.20;;Gavit;Dilip Mahadu;IND;2003;IND;New Delhi;2025-10-01;Male;Outdoor
 PAR;5;MT51;400;1:28.34;;Inoue;Satoshi;JPN;1978;QAT;Doha;2015-10-30;Male;Outdoor
@@ -241,7 +240,7 @@ PAR;5;MF53;DIS;26.21;;Oi;Toshie;JPN;1948;CHN;Beijing;2008-09-14;Male;Outdoor
 PAR;5;MF54;DIS;32.14;;Amiri;Hamed;IRI;1982;UAE;Dubai;2023-02-27;Male;Outdoor
 PAR;5;MF55;DIS;38.56;;Yadav;Neeraj;IND;1984;CHN;Hangzhou;2023-10-24;Male;Outdoor
 PAR;5;MF56;DIS;45.49;;Mohammadyari;Ali;IRI;1982;KOR;Incheon;2014-10-23;Male;Outdoor
-PAR;5;MF57;DIS;48.68;;Yasa;I Kadek Dwi Purwana;INA;2008;MEX;Tlaxcala;2026-07-22;Male;Outdoor
+PAR;5;MF57;DIS;49.75;;Yasa;I Kadek Dwi Purwana;INA;2008;JPN;Nagoya, Aichi Prefecture;2026-10-20;Male;Outdoor
 PAR;0;MF62;DIS;25.12;;Record Mark;;;;;;2019-01-01;Male;Outdoor
 PAR;5;MF63;DIS;35.12;;Pang;Baolong;CHN;1987;CHN;Beijing;2019-05-11;Male;Outdoor
 PAR;0;MF64;DIS;54.61;;Record Mark;;;;;;2019-01-01;Male;Outdoor
@@ -249,10 +248,10 @@ PAR;5;MF11;SPE;47.28;;Ghangas;Monu;IND;1993;UAE;Dubai;2018-03-15;Male;Outdoor
 PAR;5;MF12;SPE;64.38;;Zhu;Pengkai;CHN;1987;GBR;London;2012-09-05;Male;Outdoor
 PAR;1;MF13;SPE;71.01;;Svechnikov;Aleksandr;UZB;1998;GBR;London;2017-07-19;Male;Outdoor
 PAR;5;MF33;SPE;27.07;;Rezaei Moein;Erfan;IRI;1998;CHN;Hangzhou;2023-10-26;Male;Outdoor
-PAR;5;MF34;SPE;41.52;;Afrooz;Saeid;IRI;1990;IND;New Delhi;2025-10-02;Male;Outdoor
+PAR;5;MF34;SPE;42.58;;Afrooz;Saeid;IRI;1990;JPN;Nagoya, Aichi Prefecture;2026-10-22;Male;Outdoor
 PAR;5;MF35;SPE;56.07;;Guo;Wei;CHN;1982;CHN;Beijing;2008-09-08;Male;Outdoor
 PAR;5;MF36;SPE;39.17;;Li;Cuiqing;CHN;1997;CHN;Beijing;2017-05-13;Male;Outdoor
-PAR;5;MF37;SPE;57.81;;Xia;Dong;CHN;1984;CHN;Beijing;2008-09-09;Male;Outdoor
+PAR;5;MF37;SPE;60.49;;;Haney;IND;2006;JPN;Nagoya, Aichi Prefecture;2026-10-23;Male;Outdoor
 PAR;5;MF38;SPE;52.52;;An;Dongquan;CHN;1987;CHN;Hangzhou;2023-10-25;Male;Outdoor
 PAR;5;MF40;SPE;39.08;;Naas;Ahmed;IRQ;1992;UAE;Dubai;2022-03-22;Male;Outdoor
 PAR;5;MF41;SPE;48.94;;Sun;Pengxiang;CHN;1991;JPN;Kobe;2024-05-25;Male;Outdoor
@@ -263,7 +262,7 @@ PAR;5;MF46;SPE;68.6;;Gurjar;Sundar Singh;IND;1996;CHN;Hangzhou;2023-10-25;Male;O
 PAR;5;MF52;SPE;16.58;;Almazam;Humaid Murad;UAE;1979;QAT;Doha;2007-11-03;Male;Outdoor
 PAR;5;MF53;SPE;22.08;;Jokar;Abdolreza;IRI;1970;CHN;Beijing;2008-09-12;Male;Outdoor
 PAR;5;MF54;SPE;32.24;;Baziyarshoorijeh;Ali;IRI;1999;IND;New Delhi;2025-10-04;Male;Outdoor
-PAR;5;MF55;SPE;35.61;;Zhou;Feifei;CHN;1993;CHN;Guangzhou;2025-12-13;Male;Outdoor
+PAR;5;MF55;SPE;37.63;;Zhou;Feifei;CHN;1993;JPN;Nagoya, Aichi Prefecture;2026-10-21;Male;Outdoor
 PAR;5;MF56;SPE;39.22;;Alvanpour;Mohammad;IRI;1986;INA;Jakarta;2018-10-11;Male;Outdoor
 PAR;1;MF57;SPE;52.06;;Odilov;Yorkinbek;UZB;2000;IND;New Delhi;2025-09-28;Male;Outdoor
 PAR;0;MF62;SPE;31.21;;Record Mark;;;;;;2019-01-01;Male;Outdoor
@@ -430,7 +429,7 @@ PAR;5;WF56;KUG;7.7;;Lai;Xiaojuan;CHN;1996;TUN;Tunis;2026-06-19;Female;Outdoor
 PAR;5;WF57;KUG;11.06;;Xu;Mian;CHN;1997;CHN;Hangzhou;2023-10-24;Female;Outdoor
 PAR;5;WF63;KUG;10.06;;Zheng;Baozhu;CHN;1969;CHN;Beijing;2008-09-09;Female;Outdoor
 PAR;0;WF64;KUG;8.96;;Record Mark;;;;;;2019-01-01;Female;Outdoor
-PAR;5;WF11;DIS;41.33;;Xue;Enhui;CHN;1982;CHN;Guangzhou;2025-12-10;Female;Outdoor
+PAR;5;WF11;DIS;42.19;;Liang;Hongxia;CHN;2001;JPN;Nagoya, Aichi Prefecture;2026-10-21;Female;Outdoor
 PAR;5;WF12;DIS;44.56;;Xu;Hongyan;CHN;;GRE;Athens;2004-09-23;Female;Outdoor
 PAR;5;WF13;DIS;29.7;;Liu;Ya-Ting;TPE;1991;CHN;Beijing;2013-04-24;Female;Outdoor
 PAR;5;WF32;DIS;9.85;;Alkaabi;Thekra;UAE;2001;POR;Vila Real de Santo Anto;2022-11-27;Female;Outdoor
@@ -443,7 +442,7 @@ PAR;0;WF38;DIS;36.1;;Record Mark;;;;;;2026-01-01;Female;Outdoor
 PAR;1;WF40;DIS;25.71;;Mukhtorova;Madina;UZB;2006;CZE;Olomouc;2026-07-02;Female;Outdoor
 PAR;1;WF41;DIS;28.83;;Akhmatova;Navruza;UZB;2005;IND;New Delhi;2025-10-03;Female;Outdoor
 PAR;0;WF42;DIS;26.29;;Record Mark;;;;;;2019-01-01;Female;Outdoor
-PAR;5;WF43;DIS;28.92;;Houshmand;Vajiheh;IRI;1983;CHN;Hangzhou;2023-10-27;Female;Outdoor
+PAR;5;WF43;DIS;30.04;;Houshmand;Vajiheh;IRI;1983;JPN;Nagoya, Aichi Prefecture;2026-10-20;Female;Outdoor
 PAR;5;WF44;DIS;44.73;;Yao;Juan;CHN;1984;JPN;Tokyo;2021-08-29;Female;Outdoor
 PAR;5;WF45;DIS;25.72;;Tychshenko;Irina;KAZ;1974;CZE;Olomouc;2026-07-02;Female;Outdoor
 PAR;5;WF46;DIS;42.12;;Wu;Hong Ping;CHN;1970;GRE;Athens;2004-09-25;Female;Outdoor
@@ -474,7 +473,7 @@ PAR;1;WF46;SPE;43.12;;Yigitalieva;Shahinakhon;UZB;2008;FRA;Paris;2024-09-06;Fema
 PAR;5;WF53;SPE;10.15;;Malik;Deepa;IND;1970;INA;Jakarta;2018-10-08;Female;Outdoor
 PAR;1;WF54;SPE;21.12;;Kurbanova;Nurkhon;UZB;1994;FRA;Paris;2024-09-07;Female;Outdoor
 PAR;5;WF55;SPE;22.68;;Lin;Sitong;CHN;2000;JPN;Kobe;2024-05-21;Female;Outdoor
-PAR;5;WF56;SPE;24.63;;Lai;Xiaojuan;CHN;1996;TUN;Tunis;2026-06-17;Female;Outdoor
+PAR;5;WF56;SPE;26.81;;Lai;Xiaojuan;CHN;1996;JPN;Nagoya, Aichi Prefecture;2026-10-20;Female;Outdoor
 PAR;5;WF57;SPE;25.68;;Amini Nogourani;Mahnaz;IRI;1972;INA;Jakarta;2018-10-10;Female;Outdoor
 PAR;5;WF64;SPE;14.76;;Takado;Fumiko;JPN;1973;JPN;Tokyo;2026-09-22;Female;Outdoor
 PAR;0;WF31;KEU;22.74;;Record Mark;;;;;;2026-01-01;Female;Outdoor
